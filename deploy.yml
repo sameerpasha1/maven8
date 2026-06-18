@@ -1,0 +1,8 @@
+---
+  - name: deploy jar file
+    hosts: localhost
+    tasks:
+      - name: Copy JAR file
+        copy:
+            src: target/maven8-1.0-SNAPSHOT.jar
+            dest: /home/cbitexam/maven8-1.0-SNAPSHOT.jar
